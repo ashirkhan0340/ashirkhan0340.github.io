@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>WhatsApp for WooCommerce: Free Plugin by On Cloud API</title>
-<meta name="description" content="Send WooCommerce order updates on WhatsApp with the free, open-source On Cloud API plugin. See supported events, setup steps, template examples and real costs.">
+<meta name="description" content="Send WooCommerce order updates on WhatsApp with the free, open-source On Cloud API plugin. Plus AI agents for WhatsApp calls and chats, a team inbox and real costs.">
 <link rel="canonical" href="https://ashirkhan0340.github.io/">
 <meta name="robots" content="index, follow">
 <meta name="google-site-verification" content="Bx_Vv9q-J6OWamcv8KYiZLUp79sMcBQ8gpmpj8YoRjQ">
@@ -82,6 +82,7 @@ nav a:hover{text-decoration:underline}
 .demo .note{padding:.85rem 1.1rem;margin:0}
 section{padding:4rem 0;border-top:1px solid var(--line)}
 .cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1.75rem 3.5rem;margin-top:2rem}
+.after{margin:2rem 0 0}
 .cols p{color:var(--soft);margin:0}
 .scroll{overflow-x:auto;margin:1.5rem 0}
 table{border-collapse:collapse;width:100%}
@@ -101,8 +102,20 @@ details p{color:var(--soft)}
 footer{background:var(--ink);color:#d9e0cd;padding:3rem 0}
 footer a{color:var(--lime)}
 footer p:last-child{margin:0}
+.ai{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:2rem 3.5rem;align-items:start;margin-top:2.25rem}
+.ai h3{font-size:1.35rem;margin-bottom:.6rem}
+.ai ul{padding-left:1.1rem;margin:0 0 1rem}
+.ai li{margin-bottom:.4rem}
+.call{background:var(--ink);color:#eef3e4;border-radius:18px;padding:1.35rem}
+.call .top{display:flex;justify-content:space-between;gap:1rem;font-weight:650;border-bottom:1px solid #364028;padding-bottom:.85rem;margin-bottom:1rem}
+.call .top span:last-child{color:var(--lime);font-variant-numeric:tabular-nums}
+.call p{margin:0 0 .85rem}
+.call b{display:block;font-size:.88rem;color:#aebb98;font-weight:600}
+.call .sum{border-top:1px solid #364028;padding-top:.85rem;margin:0}
+.agent{border-top:1px solid var(--line);margin-top:2.5rem;padding-top:2rem}
+.agent h3{font-size:1.35rem;margin-bottom:.6rem}
 @media(max-width:480px){th,td{padding-right:.6rem;font-size:.95rem}}
-@media(max-width:820px){.hero,.cols{grid-template-columns:minmax(0,1fr)}.hero{gap:2.5rem;padding-top:1.5rem;padding-bottom:3.5rem}section{padding:3rem 0}}
+@media(max-width:820px){.hero,.cols,.ai{grid-template-columns:minmax(0,1fr)}.hero{gap:2.5rem;padding-top:1.5rem;padding-bottom:3.5rem}section{padding:3rem 0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
@@ -110,7 +123,7 @@ footer p:last-child{margin:0}
 <header><div class="wrap">
   <a class="brand" href="https://oncloudapi.com/"><img src="assets/icon.png" width="36" height="36" alt="">On Cloud API</a>
   <nav aria-label="Main">
-    <a href="#features">Features</a><a href="#install">Install</a><a href="#cost">Cost</a><a href="#faq">FAQ</a>
+    <a href="#features">Features</a><a href="#ai">AI and calls</a><a href="#apps">Apps</a><a href="#install">Install</a><a href="#cost">Cost</a><a href="#faq">FAQ</a>
     <a href="https://github.com/ashirkhan0340/on-cloud-api-woocommerce-plugin">GitHub</a>
   </nav>
 </div></header>
@@ -151,6 +164,67 @@ footer p:last-child{margin:0}
     <div><h3>Delivery logs</h3><p>See the request and response for every message, retry in one click, and read plain-English hints for Meta's error codes.</p></div>
     <div><h3>Checkout opt-in</h3><p>Add a WhatsApp consent checkbox to the classic or block checkout. You can limit automations to customers who opted in.</p></div>
     <div><h3>Background sending</h3><p>Messages go through WooCommerce Action Scheduler, so checkout stays fast. Rate-limit and network errors are tried up to three times.</p></div>
+  </div>
+</div></section>
+
+<section id="ai"><div class="wrap">
+  <h2>AI agents for WhatsApp chats and calls</h2>
+  <p>The plugin sends the order update. When the customer writes back or calls, On Cloud API can have an AI agent answer first and pass the harder cases to your team.</p>
+  <div class="ai">
+    <div>
+      <h3>An AI agent that answers WhatsApp calls</h3>
+      <p>The <a href="https://oncloudapi.com/ai-calling-agent-for-whatsapp">AI calling agent for WhatsApp</a> picks up calls to your business number day and night, or only during the hours you set.</p>
+      <ul>
+        <li>Speaks Urdu, English, Arabic, Hindi and other languages your voice model supports</li>
+        <li>Answers from your own prices, policies and FAQs</li>
+        <li>Leaves a call log, transcript and summary for your team</li>
+        <li>Keeps calls and chat on the same number</li>
+      </ul>
+      <p class="small">Meta charges nothing when customers call you. The AI Calling app is $9.99 a month, or $0 extra on the Enterprises plan. You also need your own ElevenLabs account, about $0.08 a minute beyond its included minutes, and a messaging limit of at least 2,000 customers a day.</p>
+    </div>
+    <div class="call" role="group" aria-label="Example of a WhatsApp call answered by the AI agent">
+      <div class="top"><span>Example WhatsApp call</span><span>0:18</span></div>
+      <p><b>Customer</b>Hi, has my order 1042 been shipped? And do you deliver on Sundays?</p>
+      <p><b>AI agent</b>Hello, I'm the store's AI assistant. We deliver Monday to Saturday. I'll ask the team to message you about order 1042.</p>
+      <p class="sum"><b>Summary for your team</b>Asked about Sunday delivery and order 1042. Follow up in chat.</p>
+    </div>
+  </div>
+  <div class="agent">
+    <h3>An AI agent that replies to chats</h3>
+    <p>Train it on your own business data and it answers common questions, qualifies leads and hands the conversation to a person with the context attached. If you'd rather control every step, build a chatbot in the drag-and-drop flow builder with conditions, questions, delays and handoffs.</p>
+  </div>
+</div></section>
+
+<section id="apps"><div class="wrap">
+  <h2>Applications you can connect</h2>
+  <p>Add these from the marketplace in your On Cloud API panel. Read more under <a href="https://oncloudapi.com/#integrations">applications and integrations</a> on the main site.</p>
+  <div class="cols">
+    <div><h3>WhatsApp AI Calling</h3><p>An AI voice agent answers customer calls and leaves a transcript and summary.</p></div>
+    <div><h3>Claude MCP</h3><p>Claude AI replies to customers using your own instructions and the conversation so far.</p></div>
+    <div><h3>Flow Builder</h3><p>Drag and drop multi-step chatbots with conditions, questions, delays and HTTP calls.</p></div>
+    <div><h3>WhatsApp Sales Manager</h3><p>Keep track of leads, follow-ups and your sales pipeline.</p></div>
+    <div><h3>WhatsApp PAY</h3><p>Send invoices in the chat, track payment status and get notified when one is paid.</p></div>
+    <div><h3>Facebook Ads</h3><p>Run Facebook and Instagram ads that open a WhatsApp chat, and save each lead as a contact.</p></div>
+    <div><h3>Facebook Lead Capture</h3><p>Embed web forms that create contacts and send a welcome message.</p></div>
+    <div><h3>Instagram Inbox</h3><p>Handle DMs and post or reel comments as conversations, and reply publicly or privately.</p></div>
+    <div><h3>Messenger Inbox</h3><p>Answer Facebook Page messages and post comments from the same place.</p></div>
+    <div><h3>Shopify</h3><p>Send order, payment and shipping updates from a Shopify store.</p></div>
+    <div><h3>WooCommerce</h3><p>Send order alerts and bulk campaigns with the free plugin on this page.</p></div>
+    <div><h3>Web Messaging</h3><p>Add a chat widget to your website.</p></div>
+    <div><h3>n8n Webhooks</h3><p>Start n8n workflows from new messages, contacts, campaigns and bot triggers.</p></div>
+    <div><h3>Webhook</h3><p>Send real-time events to your own backend or any other endpoint.</p></div>
+  </div>
+  <p class="small after">Some are free on every plan. Premium apps cost $0 extra on the Enterprises plan and are paid add-ons on other plans. <a href="https://oncloudapi.com/pricing">Compare what each plan includes</a>.</p>
+</div></section>
+
+<section id="platform"><div class="wrap">
+  <h2>Included in the platform</h2>
+  <p>Beyond the apps, your account covers day-to-day messaging. You can <a href="https://oncloudapi.com/">see the whole WhatsApp Business platform</a> on the main site.</p>
+  <div class="cols">
+    <div><h3>Shared team inbox</h3><p>Several agents answer from one WhatsApp number, with the full conversation in view.</p></div>
+    <div><h3>Broadcasts and scheduling</h3><p>Send approved templates to many contacts, now or later, and track delivery. Meta's messaging limits still apply.</p></div>
+    <div><h3>Android app</h3><p>Reply to customers and manage chats from your phone. An iPhone app is planned.</p></div>
+    <div><h3>White-label reseller program</h3><p>Offer the platform under your own brand and pricing. See <a href="https://oncloudapi.com/reseller">how reselling works</a>.</p></div>
   </div>
 </div></section>
 
