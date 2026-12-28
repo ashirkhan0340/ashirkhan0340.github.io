@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WhatsApp for WooCommerce: Free Plugin by On Cloud API</title>
+<meta name="description" content="Send WooCommerce order updates on WhatsApp with the free, open-source On Cloud API plugin. See supported events, setup steps, template examples and real costs.">
+<link rel="canonical" href="https://ashirkhan0340.github.io/">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#f6f8f1">
+<link rel="icon" type="image/png" href="assets/icon.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ashirkhan0340.github.io/">
+<meta property="og:title" content="WhatsApp for WooCommerce: free plugin by On Cloud API">
+<meta property="og:description" content="Order updates, campaigns and delivery logs on the official WhatsApp Cloud API. Free and open source.">
+<meta property="og:image" content="https://ashirkhan0340.github.io/assets/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "On Cloud API – WhatsApp for WooCommerce",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "WordPress 5.8+, WooCommerce 6.0+, PHP 7.4+",
+  "description": "Free, open-source WooCommerce plugin that sends order notifications and campaigns through the official WhatsApp Cloud API.",
+  "url": "https://ashirkhan0340.github.io/",
+  "downloadUrl": "https://github.com/ashirkhan0340/on-cloud-api-woocommerce-plugin",
+  "license": "https://www.gnu.org/licenses/old-licenses/gpl-2.0.html",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "publisher": {
+    "@type": "Organization",
+    "name": "On Cloud API",
+    "url": "https://oncloudapi.com/",
+    "sameAs": [
+      "https://www.facebook.com/OnCloudapis/",
+      "https://www.instagram.com/oncloudapi_official/",
+      "https://www.youtube.com/@digitalizewithbrothers"
+    ]
+  }
+}
+</script>
+<style>
+@font-face{font-family:"Space Grotesk";src:url(assets/space-grotesk.woff2) format("woff2");font-weight:300 700;font-display:swap}
+:root{--paper:#f6f8f1;--card:#fff;--ink:#12170b;--soft:#4c5542;--line:#d8dfcb;--lime:#a8e92d;--link:#3d6200;--chat:#e6e9dc;--bubble:#fff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:1rem}
+body{margin:0;background:var(--paper);color:var(--ink);font:1.0625rem/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+h1,h2,h3,.brand{font-family:"Space Grotesk",system-ui,sans-serif;line-height:1.12;letter-spacing:-.02em;text-wrap:balance}
+h1{font-size:clamp(2.3rem,5.6vw,4rem);margin:0 0 1.25rem}
+h2{font-size:clamp(1.65rem,3.2vw,2.35rem);margin:0 0 1rem}
+h3{font-size:1.15rem;margin:0 0 .35rem;letter-spacing:-.01em}
+p{margin:0 0 1rem;max-width:66ch}
+a{color:var(--link);text-underline-offset:.18em}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--link);outline-offset:3px;border-radius:4px}
+code{font:.88em ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:#e9eedd;padding:.1em .35em;border-radius:4px;overflow-wrap:anywhere}
+.wrap{max-width:1120px;margin:0 auto;padding:0 1.25rem}
+header .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.5rem 1.5rem;padding-top:1.1rem;padding-bottom:1.1rem}
+.brand{display:flex;align-items:center;gap:.6rem;font-weight:700;color:var(--ink);text-decoration:none}
+.brand img{border-radius:8px;display:block}
+nav{display:flex;flex-wrap:wrap;gap:.25rem 1.25rem}
+nav a{color:var(--ink);text-decoration:none;padding:.35rem 0}
+nav a:hover{text-decoration:underline}
+.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:3.5rem;align-items:center;padding-top:3rem;padding-bottom:5rem}
+.lead{font-size:1.2rem;color:var(--soft)}
+.actions{display:flex;flex-wrap:wrap;gap:.75rem 1.5rem;align-items:center;margin:1.75rem 0 1.25rem}
+.btn{display:inline-block;background:var(--lime);color:var(--ink);font-weight:650;text-decoration:none;padding:.8rem 1.35rem;border-radius:10px}
+.btn:hover{background:#97d61f}
+.small{font-size:.93rem;color:var(--soft)}
+.demo{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.pick{display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid var(--line)}
+.pick button{font:inherit;font-size:.95rem;min-height:46px;background:none;border:0;color:var(--soft);cursor:pointer;padding:.6rem;border-bottom:3px solid transparent}
+.pick button:hover{color:var(--ink)}
+.pick button[aria-pressed=true]{color:var(--ink);font-weight:650;border-bottom-color:var(--lime)}
+.pick button:focus-visible{outline-offset:-4px}
+.chat{background:var(--chat);padding:1.5rem 1.1rem;min-height:235px}
+.bubble{background:var(--bubble);border-radius:4px 14px 14px 14px;max-width:320px;overflow:hidden}
+.bubble p{margin:0;padding:.85rem 1rem}
+.bubble .cta{display:block;text-align:center;border-top:1px solid var(--line);padding:.6rem;color:var(--link);font-weight:600}
+.bubble .cta[hidden]{display:none}
+.demo .note{padding:.85rem 1.1rem;margin:0}
+section{padding:4rem 0;border-top:1px solid var(--line)}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1.75rem 3.5rem;margin-top:2rem}
+.cols p{color:var(--soft);margin:0}
+.scroll{overflow-x:auto;margin:1.5rem 0}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:.75rem 1.25rem .75rem 0;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:650}
+.num{text-align:right;font-variant-numeric:tabular-nums;padding-right:0}
+.steps{padding:0;margin:2rem 0;list-style:none;counter-reset:s;max-width:780px}
+.steps li{counter-increment:s;display:grid;grid-template-columns:2.75rem minmax(0,1fr);padding:1.1rem 0;border-top:1px solid var(--line)}
+.steps li::before{content:counter(s);font:700 1.35rem/1.3 "Space Grotesk",sans-serif;color:var(--link)}
+.steps p{margin:0;color:var(--soft)}
+details{border-top:1px solid var(--line);max-width:780px}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-weight:650;padding:1rem 0}
+details p{color:var(--soft)}
+.links{padding-left:1.1rem;margin:0}
+.links li{margin-bottom:.6rem}
+footer{background:var(--ink);color:#d9e0cd;padding:3rem 0}
+footer a{color:var(--lime)}
+footer p:last-child{margin:0}
+@media(max-width:480px){th,td{padding-right:.6rem;font-size:.95rem}}
+@media(max-width:820px){.hero,.cols{grid-template-columns:minmax(0,1fr)}.hero{gap:2.5rem;padding-top:1.5rem;padding-bottom:3.5rem}section{padding:3rem 0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="brand" href="https://oncloudapi.com/"><img src="assets/icon.png" width="36" height="36" alt="">On Cloud API</a>
+  <nav aria-label="Main">
+    <a href="#features">Features</a><a href="#install">Install</a><a href="#cost">Cost</a><a href="#faq">FAQ</a>
+    <a href="https://github.com/ashirkhan0340/on-cloud-api-woocommerce-plugin">GitHub</a>
+  </nav>
+</div></header>
+
+<main>
+<div class="wrap hero">
+  <div>
+    <h1>WooCommerce order updates, sent on WhatsApp</h1>
+    <p class="lead">A free, open-source plugin that messages your customers when an order is placed, shipped, completed or waiting for payment. It sends from your own business number through the official WhatsApp Cloud API.</p>
+    <div class="actions">
+      <a class="btn" href="https://github.com/ashirkhan0340/on-cloud-api-woocommerce-plugin">Get the plugin on GitHub</a>
+      <a href="https://oncloudapi.com/blogs/whatsapp-for-woocommerce-the-free-on-cloud-api-plugin-for-order-notifications-campaigns-and-delivery-logs">Read the full guide</a>
+    </div>
+    <p class="small">Needs WordPress 5.8+, WooCommerce 6.0+, PHP 7.4+ and an <a href="https://oncloudapi.com/">On Cloud API</a> account.</p>
+  </div>
+  <div class="demo">
+    <div class="pick" role="group" aria-label="Choose an order event">
+      <button type="button" aria-pressed="true" data-e="placed">Order placed</button>
+      <button type="button" aria-pressed="false" data-e="shipped">Shipped</button>
+      <button type="button" aria-pressed="false" data-e="done">Completed</button>
+      <button type="button" aria-pressed="false" data-e="pay">Pending payment</button>
+    </div>
+    <div class="chat"><div class="bubble" aria-live="polite">
+      <p id="msg">Hi Sara, thanks for your order 1042. Total: $48.00. We'll message you when it ships.</p>
+      <span class="cta" id="cta" hidden></span>
+    </div></div>
+    <p class="note small">Example messages with sample order data. You write the templates and Meta approves them.</p>
+  </div>
+</div>
+
+<section id="features"><div class="wrap">
+  <h2>What the plugin does</h2>
+  <p>It covers more than 15 order events, and you switch them on one at a time. Each event sends once per order, so a status that flips back and forth won't spam the customer.</p>
+  <div class="cols">
+    <div><h3>Order notifications</h3><p>Order placed, payment received, processing, completed, on hold, failed, cancelled and refunded. Custom statuses such as "Out for delivery" from other plugins appear automatically.</p></div>
+    <div><h3>Templates filled from the order</h3><p>Map 30+ placeholders like <code>{first_name}</code>, <code>{order_total}</code> and <code>{tracking_url}</code> to your approved templates, then preview and send a test.</p></div>
+    <div><h3>Bulk campaigns</h3><p>Message recent buyers, customers with a given order status, or a pasted list. Schedule it, pause it, and retry the messages that failed.</p></div>
+    <div><h3>Delivery logs</h3><p>See the request and response for every message, retry in one click, and read plain-English hints for Meta's error codes.</p></div>
+    <div><h3>Checkout opt-in</h3><p>Add a WhatsApp consent checkbox to the classic or block checkout. You can limit automations to customers who opted in.</p></div>
+    <div><h3>Background sending</h3><p>Messages go through WooCommerce Action Scheduler, so checkout stays fast. Rate-limit and network errors are tried up to three times.</p></div>
+  </div>
+</div></section>
+
+<section id="install"><div class="wrap">
+  <h2>Install it in five steps</h2>
+  <p>You need a connected WhatsApp Business number and at least one approved template first. If you're new to this, start with <a href="https://oncloudapi.com/whatsapp-cloud-api">what the WhatsApp Cloud API is</a>.</p>
+  <ol class="steps">
+    <li><div><h3>Download the ZIP</h3><p>Take the latest release from the <a href="https://github.com/ashirkhan0340/on-cloud-api-woocommerce-plugin">plugin repository</a>, or use Code, then Download ZIP.</p></div></li>
+    <li><div><h3>Upload it to WordPress</h3><p>Go to Plugins, Add New, Upload Plugin. Choose the ZIP and click Activate.</p></div></li>
+    <li><div><h3>Copy your API token</h3><p>Log in to <a href="https://waba.oncloudapi.com">the On Cloud API dashboard</a>, open API Docs and copy the token.</p></div></li>
+    <li><div><h3>Connect and sync</h3><p>In WordPress, open On Cloud API, then Settings. Paste the token and click "Test connection &amp; sync templates".</p></div></li>
+    <li><div><h3>Turn on your first event</h3><p>Under Automations, pick an event and a template, map the variables, send yourself a test, then save.</p></div></li>
+  </ol>
+  <p>If a test fails, open Delivery logs first. The hint there usually shows whether the template, the phone number or the account is the problem.</p>
+</div></section>
+
+<section id="cost"><div class="wrap">
+  <h2>What it costs per order</h2>
+  <p>The plugin is free. You pay for an On Cloud API plan, from $9.99 a month plus a one-time setup fee, and Meta's fee for each delivered template. On Cloud API adds no markup to Meta's rates.</p>
+  <div class="scroll" tabindex="0" role="region" aria-label="Meta utility message costs by country">
+  <table>
+    <thead><tr><th scope="col">Customer in</th><th scope="col" class="num">One utility message</th><th scope="col" class="num">Three updates per order</th></tr></thead>
+    <tbody>
+      <tr><td>Pakistan</td><td class="num">$0.0150</td><td class="num">$0.045</td></tr>
+      <tr><td>UAE</td><td class="num">$0.0157</td><td class="num">$0.047</td></tr>
+      <tr><td>United Kingdom</td><td class="num">$0.0220</td><td class="num">$0.066</td></tr>
+      <tr><td>USA</td><td class="num">$0.0034</td><td class="num">$0.010</td></tr>
+      <tr><td>Bangladesh</td><td class="num">$0.0037</td><td class="num">$0.011</td></tr>
+      <tr><td>India</td><td class="num">$0.0014</td><td class="num">$0.004</td></tr>
+    </tbody>
+  </table></div>
+  <p class="small">Meta rates from 1 October 2026, as published by On Cloud API. Marketing messages cost more. Check the <a href="https://oncloudapi.com/blogs/whatsapp-business-api-pricing-2026-country-wise-rates">country-wise rate guide</a> and <a href="https://oncloudapi.com/pricing">current plans and setup fees</a> before you budget.</p>
+</div></section>
+
+<section id="faq"><div class="wrap">
+  <h2>Common questions</h2>
+  <details><summary>Does it use the official WhatsApp API?</summary><p>Yes. Messages go from your store to On Cloud API and then through Meta's WhatsApp Cloud API. It doesn't use QR-code linking or WhatsApp Web automation, which <a href="https://oncloudapi.com/blogs/whatsapp-api-ban-risk-official-cloud-api-vs-unofficial-apis">can get a number banned</a>.</p></details>
+  <details><summary>Why do order updates need templates?</summary><p>WhatsApp only allows free-form messages within 24 hours of the customer's last message. An order update starts the conversation, so it has to use a template Meta has approved.</p></details>
+  <details><summary>Where do customer replies go?</summary><p>Replies land in your On Cloud API live chat, where your team can answer from a shared inbox.</p></details>
+  <details><summary>Does it work with HPOS?</summary><p>Yes. It supports WooCommerce High-Performance Order Storage and is tested up to WooCommerce 9.5.</p></details>
+  <details><summary>Can developers extend it?</summary><p>Yes. There are five filters and one action. For example, <code>oca_wc_order_vars</code> adds your own placeholders and <code>oca_wc_should_send</code> skips a message for an order.</p></details>
+  <details><summary>Is this plugin right for every store?</summary><p>No. If you only want one or two notifications and are happy to manage your own Meta tokens, a simpler direct-to-Meta plugin may be enough. This one suits stores that also want campaigns, logs and a team inbox.</p></details>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Useful guides for store owners</h2>
+  <ul class="links">
+    <li><a href="https://oncloudapi.com/blogs/abandoned-cart-recovery-on-whatsapp-a-step-by-step-automation-guide">Recover abandoned carts on WhatsApp, step by step</a></li>
+    <li><a href="https://oncloudapi.com/blogs/how-to-safely-use-whatsapp-automation-without-getting-banned">Automate WhatsApp without getting banned</a></li>
+    <li><a href="https://oncloudapi.com/whatsapp-api-for-ecommerce">How ecommerce stores use the WhatsApp API</a></li>
+    <li><a href="https://oncloudapi.com/blogs/how-to-integrate-whatsapp-business-api-into-your-software-crm-apps">Connect the API to your CRM or own software</a></li>
+  </ul>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <p>The plugin is built and maintained by Wolf Software Solutions, the team behind <a href="https://oncloudapi.com/">oncloudapi.com</a>. It is released under GPLv2.</p>
+  <p>Need help? <a href="https://oncloudapi.com/contact">Contact the On Cloud API team</a> or <a href="https://github.com/ashirkhan0340/on-cloud-api-woocommerce-plugin/issues">report a bug on GitHub</a>.</p>
+</div></footer>
+
+<script>
+const M={
+  placed:["Hi Sara, thanks for your order 1042. Total: $48.00. We'll message you when it ships."],
+  shipped:["Good news Sara, order 1042 is on its way. Track it with number TRK-20817 using the button below.","Track order"],
+  done:["Hi Sara, your order 1042 has been delivered. Reply here if anything isn't right."],
+  pay:["Hi Sara, order 1042 is waiting for payment of $48.00. You can pay securely with the button below.","Pay now"]
+};
+const msg=document.getElementById("msg"),cta=document.getElementById("cta"),btns=document.querySelectorAll(".pick button");
+btns.forEach(b=>b.addEventListener("click",()=>{
+  btns.forEach(x=>x.setAttribute("aria-pressed",x===b));
+  const [text,label]=M[b.dataset.e];
+  msg.textContent=text;cta.textContent=label||"";cta.hidden=!label;
+}));
+</script>
+</body>
+</html>
